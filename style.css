@@ -1,0 +1,85 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+div {
+    padding: 20px;
+}
+
+body > div:first-child {
+    background-color: #14c217;
+    color: rgb(32, 120, 75);
+}
+
+a {
+    color: rgb(26, 130, 80);
+    text-decoration: none;
+    margin: 10px;
+}
+
+#home {
+    background-color: #3be4c5;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+h2 {
+    color: #08e1ed;
+}
+
+button {
+    background-color: #143d2b;
+    color: rgb(26, 167, 76);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00b64f;
+}
+
+#services div {
+    background-color: rgb(121, 183, 123);
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgb(30, 187, 113);
+}
+
+#projects {
+    background-color: rgb(35, 116, 68);
+}
+
+input, textarea {
+    padding: 10px;
+    width: 250px;
+}
+
+#contact {
+    background-color: #4f9763;
+}
+
+body > div:last-of-type {
+    background-color: #143d17;
+    color: rgb(30, 168, 113);
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    #home {
+        padding: 30px;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+}
